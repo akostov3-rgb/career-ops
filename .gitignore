@@ -37,6 +37,9 @@ jds/*
 *学位*
 *成绩单*
 
+# User CV photo (opt-in profile photo used by build-cv-html.mjs) — PII, never commit.
+assets/
+
 # Interview prep (accumulated STAR+R stories — user data)
 interview-prep/*
 !interview-prep/
